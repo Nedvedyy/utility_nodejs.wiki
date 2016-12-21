@@ -13,4 +13,4 @@ create a repository in github and clone it to the machine
 * change the index.js and push it to github
 * npm publish
 
-**Serverless.com **
+**Serverless.com**
